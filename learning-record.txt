@@ -1,0 +1,43 @@
+INTRODUCTION TO AI — MY LEARNING RECORD
+
+Use this one editable file throughout the course. Work through the activities and feedback on screen, then capture your meaningful responses here. You can use your own accessible document or notebook instead.
+
+1. Welcome
+What do I currently think AI means? What do I want to understand?
+My response:
+
+2. What is Artificial Intelligence?
+Explain AI in your own words. How does it differ from automation, machine learning and generative AI?
+My response:
+
+3. Where do you encounter AI?
+Choose an example you encounter. What does it do, and what evidence would help you understand how it works?
+My response:
+
+4. Why does AI matter?
+Identify a genuine need, a suitable capability and a limitation or trade-off.
+My response:
+
+5. How does an AI system work?
+For one example, describe its purpose, input, model/inference, output, human use and possible consequence.
+My response:
+
+6. Challenges and Responsible Use
+What evidence, privacy, fairness and oversight questions would you ask before relying on this system?
+My response:
+
+7. Looking Ahead
+Describe one established capability, one emerging direction and one uncertain claim. What evidence would change your judgement?
+My response:
+
+8. Bring the ideas together
+After the on-screen knowledge checks, record any reasoning you revised using the feedback.
+My response:
+
+9. Consolidate
+Which three ideas will you carry forward, and why?
+My response:
+
+10. Choose what to explore next
+What do you want to be able to do next? Record a direction or a question to revisit.
+My response:

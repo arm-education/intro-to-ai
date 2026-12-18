@@ -1,0 +1,49 @@
+.aed-site-brand {
+  display: inline-flex !important;
+  align-items: baseline !important;
+  gap: 12px !important;
+  width: max-content !important;
+  color: #fff !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 0.82 !important;
+  letter-spacing: normal !important;
+  text-decoration: none !important;
+  text-transform: lowercase !important;
+  white-space: nowrap !important;
+}
+
+.aed-site-brand__arm {
+  display: block !important;
+  width: clamp(88px, 7vw, 112px) !important;
+  height: auto !important;
+  max-height: 34px !important;
+  flex: 0 0 auto !important;
+}
+
+.aed-site-brand__name {
+  color: #a78bfa !important;
+  font: 500 clamp(19px, 1.6vw, 24px)/1 Arial, Helvetica, sans-serif !important;
+  letter-spacing: -0.045em !important;
+}
+
+.aed-site-brand:hover .aed-site-brand__name,
+.aed-site-brand:focus-visible .aed-site-brand__name {
+  color: #c4b5fd !important;
+}
+
+.aed-site-brand:focus-visible {
+  outline: 2px solid #02eaea !important;
+  outline-offset: 8px !important;
+}
+
+@media (max-width: 700px) {
+  .aed-site-brand__arm {
+    width: 88px !important;
+  }
+
+  .aed-site-brand__name {
+    font-size: 19px !important;
+  }
+}
